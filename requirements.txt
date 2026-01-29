@@ -1,0 +1,6 @@
+python-binance
+requests
+numpy
+pandas
+ta-lib
+python-telegram-bot
